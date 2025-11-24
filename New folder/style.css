@@ -1,0 +1,66 @@
+/* General Body */
+body {
+    background-color: #f5fff5;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    color: #0c6b33;
+    font-weight: bold;
+}
+
+/* Home Page Buttons */
+.page-buttons .btn {
+    width: 180px;
+    margin: 10px;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.page-buttons .btn:hover {
+    transform: translateY(-4px);
+}
+
+/* Tips Cards */
+.tip-card {
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Fitness Cards */
+.routine-card {
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.routine-card:hover {
+    transform: translateY(-4px);
+}
+
+/* About Box */
+.about-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 700px;
+    margin: auto;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
